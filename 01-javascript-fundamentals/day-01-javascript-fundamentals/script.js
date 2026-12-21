@@ -384,3 +384,96 @@ console.log("Projected investment value:", projectedValue.toFixed(2));
 // ==========================================
 // END OF LESSON 1.7
 // ==========================================
+// ==========================================
+// LESSON 1.8 - ASSIGNMENT OPERATORS
+// Developer: Sindi Livingstone
+// ==========================================
+
+console.log("=== LESSON 1.8: ASSIGNMENT OPERATORS ===");
+
+// 1. BASIC ASSIGNMENT (=)
+
+let assignmentValue = 20;
+
+console.log("Initial value:", assignmentValue);
+
+
+// 2. ADDITION ASSIGNMENT (+=)
+
+let additionStock = 50;
+
+additionStock += 25;
+additionStock += 10;
+
+console.log("Stock after additions:", additionStock);
+
+
+// 3. SUBTRACTION ASSIGNMENT (-=)
+
+let subtractionStock = 200;
+
+subtractionStock -= 45;
+subtractionStock -= 30;
+subtractionStock -= 25;
+
+console.log("Stock after sales:", subtractionStock);
+
+
+// 4. MULTIPLICATION ASSIGNMENT (*=)
+
+let multiplicationValue = 200;
+
+multiplicationValue *= 3;
+multiplicationValue *= 2;
+
+console.log("Multiplication result:", multiplicationValue);
+
+
+// 5. DIVISION ASSIGNMENT (/=)
+
+let divisionValue = 36000;
+
+divisionValue /= 12;
+divisionValue /= 3;
+
+console.log("Division result:", divisionValue);
+
+
+// 6. REMAINDER ASSIGNMENT (%=)
+
+let remainderProducts = 75;
+
+remainderProducts %= 8;
+
+console.log("Remaining products:", remainderProducts);
+
+
+// 7. EXPONENTIATION ASSIGNMENT (**=)
+
+let exponentiationValue = 3;
+
+exponentiationValue **= 2;
+exponentiationValue **= 2;
+
+console.log("Exponentiation result:", exponentiationValue);
+
+
+// 8. PRACTICAL BCS STOCK MANAGEMENT
+
+let warehouseStock = 100;
+
+// New delivery received
+warehouseStock += 50;
+
+// Customer purchases
+warehouseStock -= 30;
+
+// Additional customer purchase
+warehouseStock -= 20;
+
+console.log("Final warehouse stock:", warehouseStock);
+
+
+// ==========================================
+// END OF LESSON 1.8
+// ==========================================
