@@ -687,3 +687,99 @@ if (bcsCustomerActive) {
 // END OF LESSON 1.10
 // END OF MODULE 1 - JAVASCRIPT FUNDAMENTALS
 // ==========================================
+
+// ==========================================
+// MODULE 2 - PROGRAMMING LOGIC
+// LESSON 2.1 - JAVASCRIPT LOOPS
+// Developer: Sindi Livingstone
+// ==========================================
+
+console.log("=== LESSON 2.1: JAVASCRIPT LOOPS ===");
+
+
+// 1. BASIC FOR LOOP
+
+console.log("=== BASIC FOR LOOP ===");
+
+for (let i = 1; i <= 5; i++) {
+    console.log("Task", i);
+}
+
+
+// 2. FOR LOOP WITH INCREMENT OF 2
+
+console.log("=== INCREMENT BY 2 ===");
+
+for (let i = 2; i <= 10; i += 2) {
+    console.log(i);
+}
+
+
+// 3. FOR LOOP WITH INCREMENT OF 3
+
+console.log("=== INCREMENT BY 3 ===");
+
+for (let i = 3; i <= 15; i += 3) {
+    console.log(i);
+}
+
+
+// 4. COUNTING BACKWARDS
+
+console.log("=== COUNTING BACKWARDS ===");
+
+for (let i = 10; i >= 2; i -= 2) {
+    console.log(i);
+}
+
+
+// 5. WHILE LOOP
+
+console.log("=== WHILE LOOP ===");
+
+let whileCounter = 2;
+
+while (whileCounter <= 10) {
+    console.log(whileCounter);
+    whileCounter += 2;
+}
+
+
+// 6. DO...WHILE LOOP
+
+console.log("=== DO WHILE LOOP ===");
+
+let doWhileCounter = 8;
+
+do {
+    console.log(doWhileCounter);
+    doWhileCounter += 2;
+} while (doWhileCounter <= 5);
+
+
+// 7. DO...WHILE WITH UPDATED VALUE FIRST
+
+console.log("=== DO WHILE UPDATED VALUE ===");
+
+let updatedCounter = 8;
+
+do {
+    updatedCounter += 2;
+    console.log(updatedCounter);
+} while (updatedCounter <= 5);
+
+
+// 8. PRACTICAL TASK MANAGER EXAMPLE
+
+console.log("=== TASK MANAGER EXAMPLE ===");
+
+let totalTasks = 5;
+
+for (let taskNumber = 1; taskNumber <= totalTasks; taskNumber++) {
+    console.log("Processing Task", taskNumber);
+}
+
+
+// ==========================================
+// END OF LESSON 2.1
+// ==========================================
