@@ -1,0 +1,284 @@
+// ==========================================
+// JAVASCRIPT FUNDAMENTALS
+// Developer: Sindi Livingstone
+// GitHub Learning Portfolio
+// ==========================================
+
+
+// ==========================================
+// LESSON 1.1 - HELLO WORLD
+// ==========================================
+
+console.log("Hello World!");
+console.log("My name is Sindi.");
+console.log("I am learning JavaScript fundamentals.");
+
+
+// ==========================================
+// LESSON 1.2 - VARIABLES
+// ==========================================
+
+const firstName = "Sindi";
+let age = 46;
+
+const profession = "Developer";
+let currentlyLearning = "JavaScript";
+
+console.log(firstName);
+console.log(age);
+console.log(profession);
+console.log(currentlyLearning);
+
+
+// ==========================================
+// LESSON 1.3 - DATA TYPES
+// ==========================================
+
+const country = "South Africa";
+const isLearning = true;
+const yearsOfExperience = 27;
+let currentLevel = "Beginner";
+
+console.log(country);
+console.log(isLearning);
+console.log(yearsOfExperience);
+console.log(currentLevel);
+
+
+// Checking data types
+
+console.log(typeof firstName);
+console.log(typeof age);
+console.log(typeof profession);
+console.log(typeof isLearning);
+
+
+// ==========================================
+// LESSON 1.4 - LAPTOP EXERCISE
+// ==========================================
+
+const product = "Laptop";
+const price = 12000;
+const isAvailable = true;
+
+console.log(product);
+console.log(price);
+console.log(isAvailable);
+
+
+// Checking laptop data types
+
+console.log(typeof product);
+console.log(typeof price);
+console.log(typeof isAvailable);
+
+
+// Understanding Boolean vs String
+
+const availability = "true";
+
+console.log(typeof isAvailable);  // boolean
+console.log(typeof availability); // string
+
+
+// ==========================================
+// LESSON 1.5 - UNDERSTANDING BOOLEANS
+// ==========================================
+
+// Boolean values can only be true or false.
+
+const isLoggedIn = true;
+const hasPaid = false;
+const isAdmin = false;
+const accountActive = true;
+
+console.log("=== BOOLEAN PRACTICE ===");
+
+console.log(isLoggedIn);
+console.log(hasPaid);
+console.log(isAdmin);
+console.log(accountActive);
+
+
+// Checking Boolean data types
+
+console.log(typeof isLoggedIn);
+console.log(typeof hasPaid);
+console.log(typeof isAdmin);
+console.log(typeof accountActive);
+
+
+// ==========================================
+// BOOLEAN CONDITIONS - IF AND ELSE
+// ==========================================
+
+// JavaScript uses conditions to make decisions.
+
+const orderPaid = false;
+
+if (orderPaid === true) {
+    console.log("Order can proceed.");
+} else {
+    console.log("Payment is still outstanding.");
+}
+
+
+// ==========================================
+// COMPARISON OPERATORS
+// ==========================================
+
+// Checking whether an invoice is fully paid.
+
+const invoiceAmount = 8000;
+const amountReceived = 10000;
+
+// >= means greater than or equal to.
+
+const invoicePaid = amountReceived >= invoiceAmount;
+
+console.log("Invoice paid:", invoicePaid);
+
+
+// Calculate customer credit.
+
+const customerCredit = Math.max(
+    0,
+    amountReceived - invoiceAmount
+);
+
+console.log("Customer credit:", customerCredit);
+
+
+// ==========================================
+// LOGICAL OPERATOR - AND (&&)
+// ==========================================
+
+// Both conditions must be true.
+
+if (isLoggedIn && isAdmin) {
+    console.log("Administrator access granted");
+} else {
+    console.log("Administrator access denied");
+}
+
+
+// ==========================================
+// LOGICAL OPERATOR - OR (||)
+// ==========================================
+
+// At least one condition must be true.
+
+const isManager = true;
+
+if (isManager || isAdmin) {
+    console.log("Report access granted");
+} else {
+    console.log("Report access denied");
+}
+
+
+// ==========================================
+// LOGICAL OPERATOR - NOT (!)
+// ==========================================
+
+// The NOT operator reverses a Boolean value.
+
+const isBlocked = false;
+
+if (!isBlocked) {
+    console.log("User may continue");
+} else {
+    console.log("User is blocked");
+}
+
+
+// ==========================================
+// COMBINING LOGICAL OPERATORS
+// ==========================================
+
+// The user must:
+// 1. Be logged in.
+// 2. Have an active account.
+// 3. Not be blocked.
+
+if (isLoggedIn && accountActive && !isBlocked) {
+    console.log("BCS access granted");
+} else {
+    console.log("BCS access denied");
+}
+
+
+// ==========================================
+// END OF LESSON 1.5
+// ==========================================
+// ==========================================
+// LESSON 1.6 - COMPARISON OPERATORS
+// Developer: Sindi Livingstone
+// ==========================================
+
+console.log("=== LESSON 1.6 ===");
+
+// 1. STRICT EQUALITY (===)
+// Checks whether values and data types match.
+
+console.log("Strict equality:", 5 === 5);
+console.log("Different data types:", 5 === "5");
+
+// 2. STRICT INEQUALITY (!==)
+// Checks whether values or data types differ.
+
+console.log("Strict inequality:", 5 !== 3);
+console.log("Different types:", 5 !== "5");
+
+// 3. GREATER THAN (>)
+
+const stockAvailable = 15;
+const stockRequired = 10;
+
+console.log("Stock greater than required:",
+    stockAvailable > stockRequired
+);
+
+// 4. LESS THAN (<)
+
+const currentStock = 8;
+const minimumStock = 10;
+
+console.log("Stock below minimum:",
+    currentStock < minimumStock
+);
+
+// 5. GREATER THAN OR EQUAL TO (>=)
+
+const approvalLevel = 6;
+const requiredApprovalLevel = 5;
+
+console.log("Employee can approve:",
+    approvalLevel >= requiredApprovalLevel
+);
+
+// 6. LESS THAN OR EQUAL TO (<=)
+
+console.log("Stock warning required:",
+    currentStock <= minimumStock
+);
+
+// 7. PRACTICAL BCS STOCK CHECK
+
+if (stockAvailable >= stockRequired) {
+    console.log("Order can proceed");
+} else {
+    console.log("Insufficient stock");
+}
+
+// 8. PRACTICAL BCS APPROVAL CHECK
+
+if (approvalLevel >= requiredApprovalLevel) {
+    console.log("Approval permitted");
+} else {
+    console.log("Approval denied");
+}
+
+// ==========================================
+// END OF LESSON 1.6
+// ==========================================
