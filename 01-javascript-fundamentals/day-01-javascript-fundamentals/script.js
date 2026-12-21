@@ -282,3 +282,105 @@ if (approvalLevel >= requiredApprovalLevel) {
 // ==========================================
 // END OF LESSON 1.6
 // ==========================================
+// ==========================================
+// LESSON 1.7 - ARITHMETIC OPERATORS
+// Developer: Sindi Livingstone
+// ==========================================
+
+console.log("=== LESSON 1.7: ARITHMETIC OPERATORS ===");
+
+// 1. ADDITION (+)
+
+const additionItem1 = 3500;
+const additionItem2 = 2500;
+
+const additionTotal = additionItem1 + additionItem2;
+
+console.log("Addition:", additionTotal);
+
+
+// 2. STRING CONCATENATION
+
+const stringItem1 = 3500;
+const stringItem2 = "2500";
+
+console.log("String concatenation:", stringItem1 + stringItem2);
+
+
+// 3. CONVERTING STRINGS TO NUMBERS
+
+const convertedTotal = stringItem1 + Number(stringItem2);
+
+console.log("Converted addition:", convertedTotal);
+
+
+// 4. SUBTRACTION (-)
+
+const subtractionInvoice = 15000;
+const subtractionPayment = 9000;
+
+const subtractionBalance = subtractionInvoice - subtractionPayment;
+
+console.log("Outstanding balance:", subtractionBalance);
+
+
+// 5. MULTIPLICATION (*)
+
+const multiplicationQuantity = 12;
+const multiplicationPrice = 750;
+
+const multiplicationTotal = multiplicationQuantity * multiplicationPrice;
+
+console.log("Order total:", multiplicationTotal);
+
+
+// 6. DIVISION (/)
+
+const divisionExpense = 18000;
+const divisionDepartments = 6;
+
+const divisionResult = divisionExpense / divisionDepartments;
+
+console.log("Expense per department:", divisionResult);
+
+
+// 7. DIVISION BY ZERO
+
+console.log("Division by zero:", 18000 / 0);
+
+
+// 8. REMAINDER OPERATOR (%)
+
+const packagingProducts = 58;
+const packagingBoxSize = 12;
+
+const remainingProducts = packagingProducts % packagingBoxSize;
+
+console.log("Remaining products:", remainingProducts);
+
+
+// 9. EXPONENTIATION (**)
+
+const exponentBase = 4;
+const exponentPower = 3;
+
+const exponentResult = exponentBase ** exponentPower;
+
+console.log("Exponentiation result:", exponentResult);
+
+
+// 10. PRACTICAL BCS FINANCIAL FORECAST
+
+const investmentAmount = 10000;
+const annualGrowthRate = 0.05;
+const investmentYears = 3;
+
+const projectedValue =
+    investmentAmount * (1 + annualGrowthRate) ** investmentYears;
+
+console.log("Projected investment value:", projectedValue.toFixed(2));
+
+
+// ==========================================
+// END OF LESSON 1.7
+// ==========================================
