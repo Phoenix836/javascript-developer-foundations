@@ -565,3 +565,125 @@ console.log("Total processed orders:", processedOrders);
 // ==========================================
 // END OF LESSON 1.9
 // ==========================================
+
+// ==========================================
+// LESSON 1.10 - CONDITIONAL LOGIC
+// Developer: Sindi Livingstone
+// ==========================================
+
+console.log("=== LESSON 1.10: CONDITIONAL LOGIC ===");
+
+
+// 1. MULTIPLE CONDITIONS USING AND (&&)
+
+const orderCustomerActive = true;
+const orderPaymentReceived = false;
+const orderStockAvailable = 50;
+const orderStockRequired = 20;
+
+if (
+    orderCustomerActive &&
+    orderPaymentReceived &&
+    orderStockAvailable >= orderStockRequired
+) {
+    console.log("Order approved");
+} else {
+    console.log("Order cannot proceed");
+}
+
+
+// 2. ELSE IF - INVOICE STATUS
+
+const invoiceTotal = 10000;
+const invoicePayment = 6000;
+
+if (invoicePayment >= invoiceTotal) {
+    console.log("Invoice fully paid");
+} else if (invoicePayment > 0) {
+    console.log("Invoice partially paid");
+} else {
+    console.log("Invoice unpaid");
+}
+
+
+// 3. HANDLING CUSTOMER OVERPAYMENTS
+
+const overpaymentInvoice = 10000;
+const overpaymentReceived = 12000;
+
+if (overpaymentReceived > overpaymentInvoice) {
+    console.log("Invoice overpaid");
+
+    const customerCredit =
+        overpaymentReceived - overpaymentInvoice;
+
+    console.log("Customer credit:", customerCredit);
+
+} else if (overpaymentReceived === overpaymentInvoice) {
+    console.log("Invoice fully paid");
+
+} else if (overpaymentReceived > 0) {
+    console.log("Invoice partially paid");
+
+} else {
+    console.log("Invoice unpaid");
+}
+
+
+// 4. NESTED CONDITIONS - EMPLOYEE APPROVAL
+
+const employeeLoggedIn = false;
+const employeeApprovalLevel = 8;
+
+if (employeeLoggedIn) {
+
+    if (employeeApprovalLevel >= 5) {
+        console.log("Approval permitted");
+    } else {
+        console.log("Insufficient approval level");
+    }
+
+} else {
+    console.log("Please log in");
+}
+
+
+// 5. PRACTICAL BCS ORDER APPROVAL
+
+const bcsCustomerActive = true;
+const bcsOrderAmount = 5000;
+const bcsAmountPaid = 5000;
+const bcsStockAvailable = 8;
+const bcsStockRequired = 10;
+
+if (bcsCustomerActive) {
+
+    if (bcsAmountPaid >= bcsOrderAmount) {
+
+        if (bcsStockAvailable >= bcsStockRequired) {
+
+            console.log("Order approved");
+
+        } else {
+
+            console.log("Order pending: Insufficient stock");
+
+        }
+
+    } else {
+
+        console.log("Order pending: Payment outstanding");
+
+    }
+
+} else {
+
+    console.log("Order rejected: Customer account inactive");
+
+}
+
+
+// ==========================================
+// END OF LESSON 1.10
+// END OF MODULE 1 - JAVASCRIPT FUNDAMENTALS
+// ==========================================
