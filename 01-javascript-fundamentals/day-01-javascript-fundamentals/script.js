@@ -477,3 +477,91 @@ console.log("Final warehouse stock:", warehouseStock);
 // ==========================================
 // END OF LESSON 1.8
 // ==========================================
+
+// ==========================================
+// LESSON 1.9 - INCREMENT AND DECREMENT
+// Developer: Sindi Livingstone
+// ==========================================
+
+console.log("=== LESSON 1.9: INCREMENT AND DECREMENT ===");
+
+// 1. INCREMENT OPERATOR (++)
+
+let incrementStock = 10;
+
+incrementStock++;
+
+console.log("Stock after increment:", incrementStock);
+
+
+// 2. MULTIPLE INCREMENTS
+
+let completedJobs = 5;
+
+completedJobs++;
+completedJobs++;
+completedJobs++;
+
+console.log("Completed jobs:", completedJobs);
+
+
+// 3. DECREMENT OPERATOR (--)
+
+let decrementStock = 20;
+
+decrementStock--;
+
+console.log("Stock after decrement:", decrementStock);
+
+
+// 4. MULTIPLE DECREMENTS
+
+let openTickets = 12;
+
+openTickets--;
+openTickets--;
+openTickets--;
+
+console.log("Open tickets remaining:", openTickets);
+
+
+// 5. POSTFIX INCREMENT
+
+let postfixCounter = 5;
+
+console.log("Postfix original value:", postfixCounter++);
+console.log("Postfix updated value:", postfixCounter);
+
+
+// 6. PREFIX INCREMENT
+
+let prefixCounter = 5;
+
+console.log("Prefix updated value:", ++prefixCounter);
+console.log("Prefix final value:", prefixCounter);
+
+
+// 7. COMBINING PREFIX AND POSTFIX
+
+let combinedCounter = 5;
+
+console.log("First:", combinedCounter++);
+console.log("Second:", ++combinedCounter);
+console.log("Third:", combinedCounter);
+
+
+// 8. PRACTICAL BCS ORDER COUNTER
+
+let processedOrders = 0;
+
+processedOrders++;
+processedOrders++;
+processedOrders++;
+processedOrders++;
+
+console.log("Total processed orders:", processedOrders);
+
+
+// ==========================================
+// END OF LESSON 1.9
+// ==========================================
