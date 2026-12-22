@@ -1252,7 +1252,121 @@ taskManagerItems.forEach(function(task, index) {
     console.log("Task " + (index + 1) + ": " + task);
 });
 
-
 // ==========================================
 // END OF LESSON 2.5
+// ==========================================
+
+// ==========================================
+// MODULE 2 - PROGRAMMING LOGIC
+// LESSON 2.6 - JAVASCRIPT OBJECTS
+// Developer: Sindi Livingstone
+// ==========================================
+
+console.log("=== LESSON 2.6: JAVASCRIPT OBJECTS ===");
+
+
+// 1. CREATING AN OBJECT
+
+const taskObject = {
+    title: "Fix website",
+    priority: "High",
+    completed: false
+};
+
+console.log("Task object:", taskObject);
+
+
+// 2. ACCESSING OBJECT PROPERTIES
+
+console.log("Task title:", taskObject.title);
+console.log("Task priority:", taskObject.priority);
+console.log("Task completed:", taskObject.completed);
+
+
+// 3. UPDATING OBJECT PROPERTIES
+
+const updateTaskObject = {
+    title: "Test application",
+    priority: "Low",
+    completed: false
+};
+
+updateTaskObject.priority = "High";
+updateTaskObject.completed = true;
+
+console.log("Updated title:", updateTaskObject.title);
+console.log("Updated priority:", updateTaskObject.priority);
+console.log("Updated completed:", updateTaskObject.completed);
+
+
+// 4. ADDING NEW PROPERTIES
+
+const addPropertyTask = {
+    title: "Update GitHub",
+    priority: "Medium",
+    completed: false
+};
+
+addPropertyTask.priority = "High";
+addPropertyTask.dueDate = "2026-12-31";
+
+console.log("Task title:", addPropertyTask.title);
+console.log("Task priority:", addPropertyTask.priority);
+console.log("Task due date:", addPropertyTask.dueDate);
+
+
+// 5. DELETING OBJECT PROPERTIES
+
+const deletePropertyTask = {
+    title: "Review code",
+    priority: "Medium",
+    completed: false,
+    notes: "Check for errors"
+};
+
+delete deletePropertyTask.notes;
+
+console.log("Task title:", deletePropertyTask.title);
+console.log("Deleted notes:", deletePropertyTask.notes);
+console.log("Task priority:", deletePropertyTask.priority);
+
+
+// 6. BRACKET NOTATION
+
+const bracketTask = {
+    title: "Update GitHub",
+    priority: "Medium",
+    completed: true
+};
+
+const propertyName = "completed";
+
+console.log("Bracket notation:", bracketTask[propertyName]);
+console.log("Dot notation:", bracketTask.propertyName);
+console.log("Priority:", bracketTask["priority"]);
+
+
+// 7. PRACTICAL TASK MANAGER OBJECT
+
+const taskManagerObject = {
+    id: 1,
+    title: "Complete JavaScript lesson",
+    description: "Finish Lesson 2.6 on JavaScript objects",
+    priority: "High",
+    completed: false,
+    dueDate: "2026-12-31"
+};
+
+console.log("=== TASK MANAGER OBJECT ===");
+
+console.log("Task ID:", taskManagerObject.id);
+console.log("Title:", taskManagerObject.title);
+console.log("Description:", taskManagerObject.description);
+console.log("Priority:", taskManagerObject.priority);
+console.log("Completed:", taskManagerObject.completed);
+console.log("Due Date:", taskManagerObject.dueDate);
+
+
+// ==========================================
+// END OF LESSON 2.6
 // ==========================================
