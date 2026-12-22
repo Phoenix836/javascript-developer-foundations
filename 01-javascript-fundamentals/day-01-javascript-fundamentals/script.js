@@ -872,3 +872,128 @@ createTask("Update GitHub portfolio", "Medium");
 // ==========================================
 // END OF LESSON 2.2
 // ==========================================
+// ==========================================
+// MODULE 2 - PROGRAMMING LOGIC
+// LESSON 2.3 - JAVASCRIPT ARRAYS
+// Developer: Sindi Livingstone
+// ==========================================
+
+console.log("=== LESSON 2.3: JAVASCRIPT ARRAYS ===");
+
+
+// 1. CREATING AN ARRAY
+
+const learningTasks = [
+    "Learn JavaScript",
+    "Update GitHub",
+    "Build Task Manager"
+];
+
+console.log("Tasks:", learningTasks);
+
+
+// 2. ACCESSING ARRAY ELEMENTS
+
+console.log("First task:", learningTasks[0]);
+console.log("Third task:", learningTasks[2]);
+
+
+// 3. ARRAY LENGTH
+
+console.log("Total tasks:", learningTasks.length);
+
+
+// 4. ACCESSING THE LAST ELEMENT
+
+console.log(
+    "Last task:",
+    learningTasks[learningTasks.length - 1]
+);
+
+
+// 5. UPDATING ARRAY ELEMENTS
+
+const updateTasks = [
+    "Create invoice",
+    "Update website",
+    "Review code",
+    "Test application"
+];
+
+updateTasks[2] = "Fix JavaScript errors";
+
+console.log("Updated task:", updateTasks[2]);
+console.log("Array length:", updateTasks.length);
+
+
+// 6. ADDING ELEMENTS USING PUSH
+
+const addedTasks = [
+    "Learn JavaScript",
+    "Update GitHub"
+];
+
+addedTasks.push("Build Task Manager");
+addedTasks.push("Test application", "Write documentation");
+
+console.log("Tasks after adding:", addedTasks);
+console.log("Total tasks:", addedTasks.length);
+
+
+// 7. REMOVING ELEMENTS USING POP
+
+const removalTasks = [
+    "Create invoice",
+    "Update website",
+    "Review code",
+    "Test application",
+    "Commit to GitHub"
+];
+
+const removedTask = removalTasks.pop();
+
+console.log("Removed task:", removedTask);
+console.log("Remaining tasks:", removalTasks);
+console.log("Remaining count:", removalTasks.length);
+
+
+// 8. REMOVING MULTIPLE ELEMENTS
+
+const multipleRemovalTasks = [
+    "Task A",
+    "Task B",
+    "Task C",
+    "Task D",
+    "Task E"
+];
+
+multipleRemovalTasks.pop();
+multipleRemovalTasks.pop();
+
+console.log(
+    "Tasks remaining after two removals:",
+    multipleRemovalTasks.length
+);
+
+
+// 9. PRACTICAL TASK MANAGER EXAMPLE
+
+const taskManagerTasks = [
+    "Complete JavaScript lesson",
+    "Update GitHub portfolio"
+];
+
+// Add a new task
+taskManagerTasks.push("Build Task Manager");
+
+// Update an existing task
+taskManagerTasks[1] = "Commit latest lesson to GitHub";
+
+// Display task information
+console.log("Task Manager Tasks:", taskManagerTasks);
+console.log("Total Task Manager Tasks:", taskManagerTasks.length);
+
+
+// ==========================================
+// END OF LESSON 2.3
+// ==========================================
