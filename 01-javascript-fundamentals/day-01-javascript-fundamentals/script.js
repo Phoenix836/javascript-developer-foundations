@@ -1169,3 +1169,90 @@ console.log("Total Tasks:", taskManagerList.length);
 // ==========================================
 // END OF LESSON 2.4
 // ==========================================
+
+// ==========================================
+// MODULE 2 - PROGRAMMING LOGIC
+// LESSON 2.5 - LOOPING THROUGH ARRAYS
+// Developer: Sindi Livingstone
+// ==========================================
+
+console.log("=== LESSON 2.5: LOOPING THROUGH ARRAYS ===");
+
+
+// 1. TRADITIONAL FOR LOOP
+
+const forLoopTasks = [
+    "Create invoice",
+    "Update website",
+    "Review code",
+    "Test application",
+    "Commit to GitHub"
+];
+
+console.log("=== TRADITIONAL FOR LOOP ===");
+
+for (let i = 0; i < forLoopTasks.length; i++) {
+    console.log(forLoopTasks[i]);
+}
+
+
+// 2. FOR...OF LOOP
+
+const forOfTasks = [
+    "Fix website",
+    "Review code",
+    "Test application",
+    "Update GitHub"
+];
+
+console.log("=== FOR...OF LOOP ===");
+
+for (const task of forOfTasks) {
+    console.log("Processing:", task);
+}
+
+
+// 3. FOREACH LOOP
+
+const forEachTasks = [
+    "Create invoice",
+    "Update website",
+    "Review code",
+    "Test application"
+];
+
+console.log("=== FOREACH LOOP ===");
+
+forEachTasks.forEach(function(task) {
+    console.log(task);
+});
+
+
+// 4. FOREACH WITH INDEX
+
+console.log("=== FOREACH WITH INDEX ===");
+
+forEachTasks.forEach(function(task, index) {
+    console.log((index + 1) + ". " + task);
+});
+
+
+// 5. PRACTICAL TASK MANAGER EXAMPLE
+
+const taskManagerItems = [
+    "Complete JavaScript lesson",
+    "Update GitHub portfolio",
+    "Build Task Manager",
+    "Test application"
+];
+
+console.log("=== TASK MANAGER TASK LIST ===");
+
+taskManagerItems.forEach(function(task, index) {
+    console.log("Task " + (index + 1) + ": " + task);
+});
+
+
+// ==========================================
+// END OF LESSON 2.5
+// ==========================================
