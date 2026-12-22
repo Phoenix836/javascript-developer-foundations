@@ -1509,3 +1509,148 @@ for (const task of taskManagerData) {
 // ==========================================
 // END OF LESSON 2.7
 // ==========================================
+
+// ==========================================
+// MODULE 2 - PROGRAMMING LOGIC
+// LESSON 2.8 - ADVANCED ARRAY METHODS
+// Developer: Sindi Livingstone
+// ==========================================
+
+console.log("=== LESSON 2.8: ADVANCED ARRAY METHODS ===");
+
+
+// 1. MAP - TRANSFORM ARRAY VALUES
+
+const mapNumbers = [5, 10, 15, 20];
+
+const mappedResults = mapNumbers.map(function(number) {
+    return number + 5;
+});
+
+console.log("Mapped results:", mappedResults);
+console.log("Original numbers:", mapNumbers);
+
+
+// 2. MAP - EXTRACT TASK TITLES
+
+const mapTasks = [
+    { title: "Fix website", completed: false },
+    { title: "Update GitHub", completed: true },
+    { title: "Review code", completed: false }
+];
+
+const mappedTitles = mapTasks.map(function(task) {
+    return task.title;
+});
+
+console.log("Task titles:", mappedTitles);
+
+
+// 3. FILTER - FIND PENDING TASKS
+
+const filterTasks = [
+    { title: "Create invoice", completed: false },
+    { title: "Update website", completed: true },
+    { title: "Review code", completed: false },
+    { title: "Test application", completed: true }
+];
+
+const pendingTasks = filterTasks.filter(function(task) {
+    return !task.completed;
+});
+
+console.log("Pending tasks:", pendingTasks);
+console.log("Pending count:", pendingTasks.length);
+console.log("Original count:", filterTasks.length);
+
+
+// 4. FIND - LOCATE A SPECIFIC TASK
+
+const findTasks = [
+    { id: 1, title: "Create invoice", completed: false },
+    { id: 2, title: "Update website", completed: true },
+    { id: 3, title: "Review code", completed: false }
+];
+
+const selectedTask = findTasks.find(function(task) {
+    return task.id === 3;
+});
+
+console.log("Selected task:", selectedTask);
+
+
+// 5. SOME - CHECK IF ANY HIGH PRIORITY TASK EXISTS
+
+const someTasks = [
+    { title: "Create invoice", priority: "Low" },
+    { title: "Update website", priority: "Medium" },
+    { title: "Fix security issue", priority: "High" }
+];
+
+const hasHighPriority = someTasks.some(function(task) {
+    return task.priority === "High";
+});
+
+console.log("Has high priority tasks:", hasHighPriority);
+
+
+// 6. EVERY - CHECK IF ALL TASKS ARE COMPLETED
+
+const everyTasks = [
+    { title: "Create invoice", completed: true },
+    { title: "Update website", completed: true },
+    { title: "Test application", completed: true }
+];
+
+const allCompleted = everyTasks.every(function(task) {
+    return task.completed;
+});
+
+console.log("All tasks completed:", allCompleted);
+
+
+// 7. REDUCE - CALCULATE TOTAL HOURS
+
+const reduceTasks = [
+    { title: "Create invoice", hours: 2 },
+    { title: "Update website", hours: 5 },
+    { title: "Review code", hours: 3 },
+    { title: "Test application", hours: 4 }
+];
+
+const totalHours = reduceTasks.reduce(function(total, task) {
+    return total + task.hours;
+}, 0);
+
+console.log("Total estimated hours:", totalHours);
+
+
+// 8. PRACTICAL TASK MANAGER STATISTICS
+
+const dashboardTasks = [
+    { id: 1, title: "Complete lesson", completed: true },
+    { id: 2, title: "Update GitHub", completed: false },
+    { id: 3, title: "Build Task Manager", completed: false },
+    { id: 4, title: "Review code", completed: true }
+];
+
+const totalDashboardTasks = dashboardTasks.length;
+
+const completedDashboardTasks = dashboardTasks.filter(function(task) {
+    return task.completed;
+}).length;
+
+const pendingDashboardTasks = dashboardTasks.filter(function(task) {
+    return !task.completed;
+}).length;
+
+console.log("=== TASK MANAGER STATISTICS ===");
+
+console.log("Total tasks:", totalDashboardTasks);
+console.log("Completed tasks:", completedDashboardTasks);
+console.log("Pending tasks:", pendingDashboardTasks);
+
+
+// ==========================================
+// END OF LESSON 2.8
+// ==========================================
