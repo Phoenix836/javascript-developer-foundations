@@ -1370,3 +1370,142 @@ console.log("Due Date:", taskManagerObject.dueDate);
 // ==========================================
 // END OF LESSON 2.6
 // ==========================================
+
+// ==========================================
+// MODULE 2 - PROGRAMMING LOGIC
+// LESSON 2.7 - ARRAYS OF OBJECTS
+// Developer: Sindi Livingstone
+// ==========================================
+
+console.log("=== LESSON 2.7: ARRAYS OF OBJECTS ===");
+
+
+// 1. CREATING AN ARRAY OF OBJECTS
+
+const structuredTasks = [
+    {
+        title: "Fix website",
+        priority: "High",
+        completed: false
+    },
+    {
+        title: "Update GitHub",
+        priority: "Medium",
+        completed: true
+    },
+    {
+        title: "Review code",
+        priority: "Low",
+        completed: false
+    }
+];
+
+console.log("All structured tasks:", structuredTasks);
+
+
+// 2. ACCESSING OBJECT PROPERTIES INSIDE AN ARRAY
+
+console.log("First task:", structuredTasks[0].title);
+console.log("Second task priority:", structuredTasks[1].priority);
+console.log("Third task completed:", structuredTasks[2].completed);
+
+
+// 3. UPDATING OBJECTS INSIDE AN ARRAY
+
+structuredTasks[0].completed = true;
+structuredTasks[2].priority = "High";
+
+console.log("Updated first task:", structuredTasks[0]);
+console.log("Updated third task:", structuredTasks[2]);
+
+
+// 4. ADDING A NEW OBJECT TO AN ARRAY
+
+structuredTasks.push({
+    title: "Test application",
+    priority: "Medium",
+    completed: false
+});
+
+console.log("Tasks after adding:", structuredTasks);
+console.log("Total tasks:", structuredTasks.length);
+
+
+// 5. LOOPING THROUGH AN ARRAY OF OBJECTS
+
+console.log("=== ALL TASK TITLES ===");
+
+for (const task of structuredTasks) {
+    console.log(task.title);
+}
+
+
+// 6. DISPLAYING MULTIPLE PROPERTIES
+
+console.log("=== TASK DETAILS ===");
+
+for (const task of structuredTasks) {
+    console.log("Task:", task.title);
+    console.log("Priority:", task.priority);
+    console.log("Completed:", task.completed);
+}
+
+
+// 7. FILTERING COMPLETED TASKS USING CONDITIONS
+
+console.log("=== COMPLETED TASKS ===");
+
+for (const task of structuredTasks) {
+    if (task.completed) {
+        console.log(task.title);
+    }
+}
+
+
+// 8. FILTERING INCOMPLETE TASKS USING NOT (!)
+
+console.log("=== INCOMPLETE TASKS ===");
+
+for (const task of structuredTasks) {
+    if (!task.completed) {
+        console.log(task.title);
+    }
+}
+
+
+// 9. PRACTICAL TASK MANAGER EXAMPLE
+
+const taskManagerData = [
+    {
+        id: 1,
+        title: "Complete JavaScript lesson",
+        priority: "High",
+        completed: true
+    },
+    {
+        id: 2,
+        title: "Update GitHub portfolio",
+        priority: "Medium",
+        completed: false
+    },
+    {
+        id: 3,
+        title: "Build Task Manager",
+        priority: "High",
+        completed: false
+    }
+];
+
+console.log("=== TASK MANAGER DATA ===");
+
+for (const task of taskManagerData) {
+    console.log("Task ID:", task.id);
+    console.log("Title:", task.title);
+    console.log("Priority:", task.priority);
+    console.log("Completed:", task.completed);
+}
+
+
+// ==========================================
+// END OF LESSON 2.7
+// ==========================================
