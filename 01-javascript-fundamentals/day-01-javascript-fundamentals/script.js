@@ -997,3 +997,175 @@ console.log("Total Task Manager Tasks:", taskManagerTasks.length);
 // ==========================================
 // END OF LESSON 2.3
 // ==========================================
+
+// ==========================================
+// MODULE 2 - PROGRAMMING LOGIC
+// LESSON 2.4 - JAVASCRIPT ARRAY METHODS
+// Developer: Sindi Livingstone
+// ==========================================
+
+console.log("=== LESSON 2.4: ARRAY METHODS ===");
+
+
+// 1. PUSH - ADD TO END
+
+const pushTasks = ["Learn JavaScript", "Update GitHub"];
+
+pushTasks.push("Build Task Manager");
+
+console.log("After push:", pushTasks);
+
+
+// 2. POP - REMOVE FROM END
+
+const popTasks = ["Task A", "Task B", "Task C"];
+
+const poppedTask = popTasks.pop();
+
+console.log("Removed with pop:", poppedTask);
+console.log("Remaining tasks:", popTasks);
+
+
+// 3. UNSHIFT - ADD TO BEGINNING
+
+const unshiftTasks = [
+    "Update GitHub",
+    "Review code",
+    "Test application"
+];
+
+unshiftTasks.unshift("Fix urgent bug");
+
+console.log("After unshift:", unshiftTasks);
+
+
+// 4. SHIFT - REMOVE FROM BEGINNING
+
+const shiftTasks = [
+    "Fix security issue",
+    "Update website",
+    "Review code"
+];
+
+const shiftedTask = shiftTasks.shift();
+
+console.log("Removed with shift:", shiftedTask);
+console.log("After shift:", shiftTasks);
+
+
+// 5. INCLUDES - CHECK IF ELEMENT EXISTS
+
+const includesTasks = [
+    "Fix website",
+    "Update GitHub",
+    "Review code",
+    "Test application"
+];
+
+console.log(
+    "Includes Update GitHub:",
+    includesTasks.includes("Update GitHub")
+);
+
+console.log(
+    "Includes review code:",
+    includesTasks.includes("review code")
+);
+
+
+// 6. INDEXOF - FIND ELEMENT POSITION
+
+const indexTasks = [
+    "Create invoice",
+    "Update website",
+    "Review code",
+    "Test application"
+];
+
+console.log(
+    "Index of Test application:",
+    indexTasks.indexOf("Test application")
+);
+
+console.log(
+    "Index of Fix database:",
+    indexTasks.indexOf("Fix database")
+);
+
+
+// 7. SLICE - COPY PART OF AN ARRAY
+
+const sliceTasks = [
+    "Task A",
+    "Task B",
+    "Task C",
+    "Task D",
+    "Task E",
+    "Task F"
+];
+
+const selectedTasks = sliceTasks.slice(2, 5);
+
+console.log("Selected tasks:", selectedTasks);
+console.log("Original array length:", sliceTasks.length);
+
+
+// 8. SPLICE - REMOVE ELEMENTS
+
+const spliceTasks = [
+    "Task A",
+    "Task B",
+    "Task C",
+    "Task D",
+    "Task E",
+    "Task F"
+];
+
+spliceTasks.splice(2, 2);
+
+console.log("After splice:", spliceTasks);
+console.log("Remaining count:", spliceTasks.length);
+
+
+// 9. PRACTICAL TASK MANAGER EXAMPLE
+
+const taskManagerList = [
+    "Complete JavaScript lesson",
+    "Update GitHub portfolio",
+    "Review project documentation"
+];
+
+// Add a task
+taskManagerList.push("Build Task Manager");
+
+// Add urgent task to beginning
+taskManagerList.unshift("Fix urgent issue");
+
+// Check whether a task exists
+console.log(
+    "Task exists:",
+    taskManagerList.includes("Build Task Manager")
+);
+
+// Find task position
+console.log(
+    "Task position:",
+    taskManagerList.indexOf("Update GitHub portfolio")
+);
+
+// Remove a specific task
+const taskToRemove = taskManagerList.indexOf(
+    "Review project documentation"
+);
+
+if (taskToRemove !== -1) {
+    taskManagerList.splice(taskToRemove, 1);
+}
+
+console.log("Final Task Manager List:", taskManagerList);
+console.log("Total Tasks:", taskManagerList.length);
+
+
+// ==========================================
+// END OF LESSON 2.4
+// ==========================================
