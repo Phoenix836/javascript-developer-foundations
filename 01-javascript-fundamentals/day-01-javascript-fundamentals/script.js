@@ -783,3 +783,92 @@ for (let taskNumber = 1; taskNumber <= totalTasks; taskNumber++) {
 // ==========================================
 // END OF LESSON 2.1
 // ==========================================
+
+// ==========================================
+// MODULE 2 - PROGRAMMING LOGIC
+// LESSON 2.2 - JAVASCRIPT FUNCTIONS
+// Developer: Sindi Livingstone
+// ==========================================
+
+console.log("=== LESSON 2.2: JAVASCRIPT FUNCTIONS ===");
+
+
+// 1. BASIC FUNCTION
+
+function greetUser() {
+    console.log("Welcome to my Task Manager!");
+}
+
+greetUser();
+
+
+// 2. CALLING A FUNCTION MULTIPLE TIMES
+
+function showMessage() {
+    console.log("Task completed successfully!");
+}
+
+showMessage();
+showMessage();
+
+
+// 3. FUNCTION WITH ONE PARAMETER
+
+function displayTask(taskName) {
+    console.log("Task: " + taskName);
+}
+
+displayTask("Learn JavaScript");
+displayTask("Build Task Manager");
+
+
+// 4. FUNCTION WITH MULTIPLE PARAMETERS
+
+function displayTaskDetails(taskName, priority) {
+    console.log("Task: " + taskName);
+    console.log("Priority: " + priority);
+}
+
+displayTaskDetails("Fix website", "High");
+displayTaskDetails("Read documentation", "Low");
+
+
+// 5. FUNCTION WITH RETURN VALUE
+
+function calculateRemainingTasks(totalTasks, completedTasks) {
+    return totalTasks - completedTasks;
+}
+
+const remainingTasks = calculateRemainingTasks(15, 7);
+
+console.log("Remaining tasks:", remainingTasks);
+
+
+// 6. USING RETURNED VALUES IN CALCULATIONS
+
+function calculateTotal(price, quantity) {
+    return price * quantity;
+}
+
+const taskTotal = calculateTotal(250, 4);
+
+const finalTaskTotal = taskTotal + 100;
+
+console.log("Final total:", finalTaskTotal);
+
+
+// 7. PRACTICAL TASK MANAGER EXAMPLE
+
+function createTask(taskName, priority) {
+    console.log("New task created:");
+    console.log("Task:", taskName);
+    console.log("Priority:", priority);
+}
+
+createTask("Complete JavaScript lesson", "High");
+createTask("Update GitHub portfolio", "Medium");
+
+
+// ==========================================
+// END OF LESSON 2.2
+// ==========================================
