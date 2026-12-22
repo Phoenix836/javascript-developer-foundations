@@ -1654,3 +1654,173 @@ console.log("Pending tasks:", pendingDashboardTasks);
 // ==========================================
 // END OF LESSON 2.8
 // ==========================================
+
+// ==========================================
+// MODULE 2 - PROGRAMMING LOGIC
+// LESSON 2.9 - FUNCTION SCOPE & MODERN JS
+// Developer: Sindi Livingstone
+// ==========================================
+
+console.log("=== LESSON 2.9: MODERN JAVASCRIPT ===");
+
+
+// 1. GLOBAL / OUTER SCOPE
+
+const module29AppName = "Sindi Task Manager";
+
+function module29DisplayAppName() {
+    console.log("App name:", module29AppName);
+}
+
+module29DisplayAppName();
+
+
+// 2. FUNCTION SCOPE
+
+function module29ShowDetails() {
+    const developer = "Sindi";
+
+    console.log("Developer:", developer);
+}
+
+module29ShowDetails();
+
+
+// 3. BLOCK SCOPE
+
+let module29TaskStatus = "Pending";
+
+if (true) {
+    module29TaskStatus = "Completed";
+
+    const message = "Task updated successfully";
+
+    console.log(message);
+}
+
+console.log("Task status:", module29TaskStatus);
+
+
+// 4. ARROW FUNCTIONS
+
+const module29CalculateTotal = (price, quantity) => {
+    return price * quantity;
+};
+
+console.log(
+    "Arrow function result:",
+    module29CalculateTotal(250, 4)
+);
+
+
+// 5. IMPLICIT RETURN
+
+const module29DoubleNumber = number => number * 2;
+
+console.log("Doubled number:", module29DoubleNumber(5));
+
+
+// 6. DEFAULT PARAMETERS
+
+function module29CreateTask(taskName, priority = "Medium") {
+    console.log("Task:", taskName);
+    console.log("Priority:", priority);
+}
+
+module29CreateTask("Test application");
+module29CreateTask("Fix security issue", "High");
+
+
+// 7. TEMPLATE LITERALS
+
+const module29TaskName = "Review code";
+const module29Priority = "Medium";
+const module29Hours = 3;
+
+console.log(
+    `Task: ${module29TaskName} | Priority: ${module29Priority} | Hours: ${module29Hours + 2}`
+);
+
+
+// 8. OBJECT DESTRUCTURING
+
+const module29TaskObject = {
+    title: "Update GitHub",
+    priority: "Medium",
+    completed: true
+};
+
+const { priority: module29PriorityValue, title: module29TitleValue } =
+    module29TaskObject;
+
+console.log("Destructured priority:", module29PriorityValue);
+console.log("Destructured title:", module29TitleValue);
+
+
+// 9. ARRAY DESTRUCTURING
+
+const module29Priorities = ["High", "Medium", "Low"];
+
+const [module29FirstPriority, module29SecondPriority] =
+    module29Priorities;
+
+console.log("First priority:", module29FirstPriority);
+console.log("Second priority:", module29SecondPriority);
+
+
+// 10. SPREAD SYNTAX
+
+const module29OriginalTasks = [
+    "Task A",
+    "Task B",
+    "Task C"
+];
+
+const module29CopiedTasks = [...module29OriginalTasks];
+
+module29CopiedTasks.pop();
+
+console.log("Original tasks:", module29OriginalTasks);
+console.log("Copied tasks:", module29CopiedTasks);
+
+
+// 11. COMBINING ARRAYS WITH SPREAD
+
+const module29MorningTasks = [
+    "Check emails",
+    "Review code"
+];
+
+const module29AfternoonTasks = [
+    "Update GitHub",
+    "Test application"
+];
+
+const module29AllTasks = [
+    ...module29MorningTasks,
+    ...module29AfternoonTasks
+];
+
+console.log("All tasks:", module29AllTasks);
+
+
+// 12. REST PARAMETERS
+
+function module29CountTasks(...tasks) {
+    return tasks.length;
+}
+
+const module29TotalTasks = module29CountTasks(
+    "Task A",
+    "Task B",
+    "Task C",
+    "Task D",
+    "Task E"
+);
+
+console.log("Total tasks:", module29TotalTasks);
+
+
+// ==========================================
+// END OF LESSON 2.9
+// ==========================================
